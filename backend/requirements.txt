@@ -1,0 +1,15 @@
+fastapi==0.115.6
+uvicorn[standard]==0.57.0
+sqlalchemy==2.0.36
+psycopg[binary]==3.3.10
+pydantic==2.14.4
+python-multipart==0.0.34
+python-socketio==5.20.0
+javalang==0.13.0
+python-jose[cryptography]==3.5.0
+bcrypt==4.2.1
+alembic==1.20.1
+ruff==0.17.7
+httpx==0.29.0
+pycrdt-websocket==0.16.9
+redis==5.2.1
